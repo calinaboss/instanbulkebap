@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.istanbulbdg.it/sitemap.xml
+Sitemap: https://instanbulbdg.it/sitemap.xml
